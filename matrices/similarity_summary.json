@@ -1,0 +1,869 @@
+{
+  "generatedAt": "2026-12-13T18:44:13.642278+00:00",
+  "models": {
+    "semantic": "BAAI/bge-m3",
+    "visual": "facebook/dinov2-large"
+  },
+  "wordCount": 144,
+  "topSemanticPairs": [
+    {
+      "a": "v-mop",
+      "aText": "拖地",
+      "b": "v-sweep",
+      "bText": "扫地",
+      "sim": 0.8675
+    },
+    {
+      "a": "shoes",
+      "aText": "鞋",
+      "b": "socks",
+      "bText": "袜子",
+      "sim": 0.8661
+    },
+    {
+      "a": "dress",
+      "aText": "连衣裙",
+      "b": "skirt",
+      "bText": "裙子",
+      "sim": 0.86
+    },
+    {
+      "a": "v-wash-face",
+      "aText": "洗脸",
+      "b": "v-wash-hands",
+      "bText": "洗手",
+      "sim": 0.8576
+    },
+    {
+      "a": "v-brush-teeth",
+      "aText": "刷牙",
+      "b": "v-wash-hands",
+      "bText": "洗手",
+      "sim": 0.8543
+    },
+    {
+      "a": "v-read-book",
+      "aText": "看书",
+      "b": "v-watch-tv",
+      "bText": "看电视",
+      "sim": 0.8512
+    },
+    {
+      "a": "pen",
+      "aText": "钢笔",
+      "b": "pencil",
+      "bText": "铅笔",
+      "sim": 0.848
+    },
+    {
+      "a": "v-read-book",
+      "aText": "看书",
+      "b": "v-write",
+      "bText": "写字",
+      "sim": 0.8441
+    },
+    {
+      "a": "bitter-gourd",
+      "aText": "苦瓜",
+      "b": "cucumber",
+      "bText": "黄瓜",
+      "sim": 0.8332
+    },
+    {
+      "a": "v-drink",
+      "aText": "喝水",
+      "b": "v-eat",
+      "bText": "吃饭",
+      "sim": 0.8283
+    },
+    {
+      "a": "v-brush-teeth",
+      "aText": "刷牙",
+      "b": "v-wash-face",
+      "bText": "洗脸",
+      "sim": 0.8215
+    },
+    {
+      "a": "v-drink",
+      "aText": "喝水",
+      "b": "v-wash-hands",
+      "bText": "洗手",
+      "sim": 0.8142
+    },
+    {
+      "a": "basketball",
+      "aText": "篮球",
+      "b": "football",
+      "bText": "足球",
+      "sim": 0.8125
+    },
+    {
+      "a": "v-draw",
+      "aText": "画画",
+      "b": "v-write",
+      "bText": "写字",
+      "sim": 0.8093
+    },
+    {
+      "a": "dog",
+      "aText": "狗",
+      "b": "horse",
+      "bText": "马",
+      "sim": 0.8069
+    },
+    {
+      "a": "v-chop",
+      "aText": "切菜",
+      "b": "v-cook",
+      "bText": "炒菜",
+      "sim": 0.8034
+    },
+    {
+      "a": "fork",
+      "aText": "叉子",
+      "b": "spoon",
+      "bText": "勺子",
+      "sim": 0.8023
+    },
+    {
+      "a": "guitar",
+      "aText": "吉他",
+      "b": "piano",
+      "bText": "钢琴",
+      "sim": 0.798
+    },
+    {
+      "a": "lemon",
+      "aText": "柠檬",
+      "b": "orange",
+      "bText": "橙子",
+      "sim": 0.7978
+    },
+    {
+      "a": "cat",
+      "aText": "猫",
+      "b": "dog",
+      "bText": "狗",
+      "sim": 0.7973
+    },
+    {
+      "a": "backpack",
+      "aText": "背包",
+      "b": "suitcase",
+      "bText": "行李箱",
+      "sim": 0.7969
+    },
+    {
+      "a": "knife",
+      "aText": "刀",
+      "b": "spoon",
+      "bText": "勺子",
+      "sim": 0.7938
+    },
+    {
+      "a": "v-brush-teeth",
+      "aText": "刷牙",
+      "b": "v-comb-hair",
+      "bText": "梳头",
+      "sim": 0.7919
+    },
+    {
+      "a": "v-brush-teeth",
+      "aText": "刷牙",
+      "b": "v-eat",
+      "bText": "吃饭",
+      "sim": 0.7888
+    },
+    {
+      "a": "apple",
+      "aText": "苹果",
+      "b": "pomegranate",
+      "bText": "石榴",
+      "sim": 0.7852
+    }
+  ],
+  "banks": {
+    "builtin-photo": {
+      "count": 120,
+      "sameCategorySemanticMean": 0.5704,
+      "crossCategorySemanticMean": 0.4086,
+      "sameCategoryVisualMean": 0.1662,
+      "crossCategoryVisualMean": 0.1107,
+      "topVisualPairs": [
+        {
+          "a": "lemon",
+          "aText": "柠檬",
+          "b": "orange",
+          "bText": "橙子",
+          "sim": 0.8693
+        },
+        {
+          "a": "garlic",
+          "aText": "大蒜",
+          "b": "onion",
+          "bText": "洋葱",
+          "sim": 0.7691
+        },
+        {
+          "a": "comb",
+          "aText": "梳子",
+          "b": "toothbrush",
+          "bText": "牙刷",
+          "sim": 0.7114
+        },
+        {
+          "a": "carrot",
+          "aText": "胡萝卜",
+          "b": "white-radish",
+          "bText": "白萝卜",
+          "sim": 0.6348
+        },
+        {
+          "a": "dress",
+          "aText": "连衣裙",
+          "b": "skirt",
+          "bText": "裙子",
+          "sim": 0.5351
+        },
+        {
+          "a": "bowl",
+          "aText": "碗",
+          "b": "plate",
+          "bText": "盘子",
+          "sim": 0.5192
+        },
+        {
+          "a": "peanut",
+          "aText": "花生",
+          "b": "walnut",
+          "bText": "核桃",
+          "sim": 0.4584
+        },
+        {
+          "a": "chair",
+          "aText": "椅子",
+          "b": "table",
+          "bText": "桌子",
+          "sim": 0.4526
+        },
+        {
+          "a": "bitter-gourd",
+          "aText": "苦瓜",
+          "b": "cucumber",
+          "bText": "黄瓜",
+          "sim": 0.4418
+        },
+        {
+          "a": "backpack",
+          "aText": "背包",
+          "b": "suitcase",
+          "bText": "行李箱",
+          "sim": 0.4416
+        },
+        {
+          "a": "pencil",
+          "aText": "铅笔",
+          "b": "ruler",
+          "bText": "尺子",
+          "sim": 0.4381
+        },
+        {
+          "a": "carrot",
+          "aText": "胡萝卜",
+          "b": "potato",
+          "bText": "土豆",
+          "sim": 0.4229
+        },
+        {
+          "a": "refrigerator",
+          "aText": "冰箱",
+          "b": "washing-machine",
+          "bText": "洗衣机",
+          "sim": 0.412
+        },
+        {
+          "a": "thermometer",
+          "aText": "体温计",
+          "b": "toothbrush",
+          "bText": "牙刷",
+          "sim": 0.4076
+        },
+        {
+          "a": "bicycle",
+          "aText": "自行车",
+          "b": "motorcycle",
+          "bText": "摩托车",
+          "sim": 0.387
+        },
+        {
+          "a": "enoki",
+          "aText": "金针菇",
+          "b": "mushroom",
+          "bText": "蘑菇",
+          "sim": 0.386
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "b": "cherry",
+          "bText": "樱桃",
+          "sim": 0.3653
+        },
+        {
+          "a": "pillow",
+          "aText": "枕头",
+          "b": "sofa",
+          "bText": "沙发",
+          "sim": 0.3618
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "b": "orange",
+          "bText": "橙子",
+          "sim": 0.357
+        },
+        {
+          "a": "cucumber",
+          "aText": "黄瓜",
+          "b": "watermelon",
+          "bText": "西瓜",
+          "sim": 0.3569
+        }
+      ],
+      "crossCategoryVisualTraps": []
+    },
+    "builtin-illustration": {
+      "count": 120,
+      "sameCategorySemanticMean": 0.5704,
+      "crossCategorySemanticMean": 0.4086,
+      "sameCategoryVisualMean": 0.3329,
+      "crossCategoryVisualMean": 0.2695,
+      "topVisualPairs": [
+        {
+          "a": "orange",
+          "aText": "橙子",
+          "b": "peach",
+          "bText": "桃子",
+          "sim": 0.8284
+        },
+        {
+          "a": "fork",
+          "aText": "叉子",
+          "b": "spoon",
+          "bText": "勺子",
+          "sim": 0.8216
+        },
+        {
+          "a": "garlic",
+          "aText": "大蒜",
+          "b": "onion",
+          "bText": "洋葱",
+          "sim": 0.8017
+        },
+        {
+          "a": "lemon",
+          "aText": "柠檬",
+          "b": "orange",
+          "bText": "橙子",
+          "sim": 0.797
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "b": "peach",
+          "bText": "桃子",
+          "sim": 0.7958
+        },
+        {
+          "a": "orange",
+          "aText": "橙子",
+          "b": "tomato",
+          "bText": "西红柿",
+          "sim": 0.7687
+        },
+        {
+          "a": "dress",
+          "aText": "连衣裙",
+          "b": "skirt",
+          "bText": "裙子",
+          "sim": 0.7661
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "b": "cherry",
+          "bText": "樱桃",
+          "sim": 0.7632
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "b": "tomato",
+          "bText": "西红柿",
+          "sim": 0.7494
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "b": "orange",
+          "bText": "橙子",
+          "sim": 0.744
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "b": "strawberry",
+          "bText": "草莓",
+          "sim": 0.7363
+        },
+        {
+          "a": "peach",
+          "aText": "桃子",
+          "b": "tomato",
+          "bText": "西红柿",
+          "sim": 0.7253
+        },
+        {
+          "a": "strawberry",
+          "aText": "草莓",
+          "b": "tomato",
+          "bText": "西红柿",
+          "sim": 0.718
+        },
+        {
+          "a": "knife",
+          "aText": "刀",
+          "b": "spoon",
+          "bText": "勺子",
+          "sim": 0.717
+        },
+        {
+          "a": "fork",
+          "aText": "叉子",
+          "b": "knife",
+          "bText": "刀",
+          "sim": 0.7053
+        },
+        {
+          "a": "bowl",
+          "aText": "碗",
+          "b": "plate",
+          "bText": "盘子",
+          "sim": 0.6974
+        },
+        {
+          "a": "lemon",
+          "aText": "柠檬",
+          "b": "peach",
+          "bText": "桃子",
+          "sim": 0.6938
+        },
+        {
+          "a": "orange",
+          "aText": "橙子",
+          "b": "potato",
+          "bText": "土豆",
+          "sim": 0.6796
+        },
+        {
+          "a": "peach",
+          "aText": "桃子",
+          "b": "pumpkin",
+          "bText": "南瓜",
+          "sim": 0.6612
+        },
+        {
+          "a": "cherry",
+          "aText": "樱桃",
+          "b": "peach",
+          "bText": "桃子",
+          "sim": 0.6603
+        }
+      ],
+      "crossCategoryVisualTraps": [
+        {
+          "a": "orange",
+          "aText": "橙子",
+          "aCat": "水果",
+          "b": "potato",
+          "bText": "土豆",
+          "bCat": "蔬菜",
+          "visualSim": 0.6796,
+          "semanticSim": 0.5026
+        },
+        {
+          "a": "lemon",
+          "aText": "柠檬",
+          "aCat": "水果",
+          "b": "potato",
+          "bText": "土豆",
+          "bCat": "蔬菜",
+          "visualSim": 0.6303,
+          "semanticSim": 0.4973
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "aCat": "水果",
+          "b": "potato",
+          "bText": "土豆",
+          "bCat": "蔬菜",
+          "visualSim": 0.5942,
+          "semanticSim": 0.5196
+        },
+        {
+          "a": "peach",
+          "aText": "桃子",
+          "aCat": "水果",
+          "b": "potato",
+          "bText": "土豆",
+          "bCat": "蔬菜",
+          "visualSim": 0.5739,
+          "semanticSim": 0.5477
+        },
+        {
+          "a": "potato",
+          "aText": "土豆",
+          "aCat": "蔬菜",
+          "b": "strawberry",
+          "bText": "草莓",
+          "bCat": "水果",
+          "visualSim": 0.5643,
+          "semanticSim": 0.4312
+        },
+        {
+          "a": "bamboo-shoot",
+          "aText": "竹笋",
+          "aCat": "蔬菜",
+          "b": "pitaya",
+          "bText": "火龙果",
+          "bCat": "水果",
+          "visualSim": 0.5564,
+          "semanticSim": 0.4986
+        },
+        {
+          "a": "mirror",
+          "aText": "镜子",
+          "aCat": "家居",
+          "b": "spoon",
+          "bText": "勺子",
+          "bCat": "日用品",
+          "visualSim": 0.5544,
+          "semanticSim": 0.5438
+        },
+        {
+          "a": "pear",
+          "aText": "梨",
+          "aCat": "水果",
+          "b": "tomato",
+          "bText": "西红柿",
+          "bCat": "蔬菜",
+          "visualSim": 0.5462,
+          "semanticSim": 0.5305
+        },
+        {
+          "a": "pineapple",
+          "aText": "菠萝",
+          "aCat": "水果",
+          "b": "tomato",
+          "bText": "西红柿",
+          "bCat": "蔬菜",
+          "visualSim": 0.5402,
+          "semanticSim": 0.5152
+        },
+        {
+          "a": "eggplant",
+          "aText": "茄子",
+          "aCat": "蔬菜",
+          "b": "strawberry",
+          "bText": "草莓",
+          "bCat": "水果",
+          "visualSim": 0.5316,
+          "semanticSim": 0.4808
+        },
+        {
+          "a": "car",
+          "aText": "汽车",
+          "aCat": "交通",
+          "b": "skirt",
+          "bText": "裙子",
+          "bCat": "衣物",
+          "visualSim": 0.5239,
+          "semanticSim": 0.4918
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "aCat": "水果",
+          "b": "eggplant",
+          "bText": "茄子",
+          "bCat": "蔬菜",
+          "visualSim": 0.5214,
+          "semanticSim": 0.5383
+        },
+        {
+          "a": "grape",
+          "aText": "葡萄",
+          "aCat": "水果",
+          "b": "potato",
+          "bText": "土豆",
+          "bCat": "蔬菜",
+          "visualSim": 0.5171,
+          "semanticSim": 0.5032
+        },
+        {
+          "a": "gloves",
+          "aText": "手套",
+          "aCat": "衣物",
+          "b": "tomato",
+          "bText": "西红柿",
+          "bCat": "蔬菜",
+          "visualSim": 0.515,
+          "semanticSim": 0.3113
+        },
+        {
+          "a": "pear",
+          "aText": "梨",
+          "aCat": "水果",
+          "b": "potato",
+          "bText": "土豆",
+          "bCat": "蔬菜",
+          "visualSim": 0.5138,
+          "semanticSim": 0.5367
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "aCat": "水果",
+          "b": "skirt",
+          "bText": "裙子",
+          "bCat": "衣物",
+          "visualSim": 0.5097,
+          "semanticSim": 0.3915
+        },
+        {
+          "a": "car",
+          "aText": "汽车",
+          "aCat": "交通",
+          "b": "trousers",
+          "bText": "裤子",
+          "bCat": "衣物",
+          "visualSim": 0.5089,
+          "semanticSim": 0.4743
+        },
+        {
+          "a": "gloves",
+          "aText": "手套",
+          "aCat": "衣物",
+          "b": "rabbit",
+          "bText": "兔子",
+          "bCat": "动物",
+          "visualSim": 0.5063,
+          "semanticSim": 0.2912
+        },
+        {
+          "a": "apple",
+          "aText": "苹果",
+          "aCat": "水果",
+          "b": "rabbit",
+          "bText": "兔子",
+          "bCat": "动物",
+          "visualSim": 0.5053,
+          "semanticSim": 0.4455
+        },
+        {
+          "a": "rabbit",
+          "aText": "兔子",
+          "aCat": "动物",
+          "b": "strawberry",
+          "bText": "草莓",
+          "bCat": "水果",
+          "visualSim": 0.5047,
+          "semanticSim": 0.473
+        }
+      ]
+    },
+    "builtin-verbs": {
+      "count": 24,
+      "sameCategorySemanticMean": 0.6911,
+      "crossCategorySemanticMean": 0.6015,
+      "sameCategoryVisualMean": 0.4148,
+      "crossCategoryVisualMean": 0.3888,
+      "topVisualPairs": [
+        {
+          "a": "v-mop",
+          "aText": "拖地",
+          "b": "v-sweep",
+          "bText": "扫地",
+          "sim": 0.8681
+        },
+        {
+          "a": "v-pour-water",
+          "aText": "倒水",
+          "b": "v-water-flowers",
+          "bText": "浇花",
+          "sim": 0.7492
+        },
+        {
+          "a": "v-call-phone",
+          "aText": "打电话",
+          "b": "v-comb-hair",
+          "bText": "梳头",
+          "sim": 0.6903
+        },
+        {
+          "a": "v-call-phone",
+          "aText": "打电话",
+          "b": "v-drink",
+          "bText": "喝水",
+          "sim": 0.6817
+        },
+        {
+          "a": "v-call-phone",
+          "aText": "打电话",
+          "b": "v-fold-clothes",
+          "bText": "叠衣服",
+          "sim": 0.6564
+        },
+        {
+          "a": "v-eat",
+          "aText": "吃饭",
+          "b": "v-write",
+          "bText": "写字",
+          "sim": 0.6437
+        },
+        {
+          "a": "v-read-book",
+          "aText": "看书",
+          "b": "v-write",
+          "bText": "写字",
+          "sim": 0.6252
+        },
+        {
+          "a": "v-comb-hair",
+          "aText": "梳头",
+          "b": "v-fold-clothes",
+          "bText": "叠衣服",
+          "sim": 0.6189
+        },
+        {
+          "a": "v-call-phone",
+          "aText": "打电话",
+          "b": "v-wear-coat",
+          "bText": "穿外套",
+          "sim": 0.6142
+        },
+        {
+          "a": "v-drink",
+          "aText": "喝水",
+          "b": "v-eat",
+          "bText": "吃饭",
+          "sim": 0.6014
+        },
+        {
+          "a": "v-drink",
+          "aText": "喝水",
+          "b": "v-pour-water",
+          "bText": "倒水",
+          "sim": 0.5875
+        },
+        {
+          "a": "v-open-door",
+          "aText": "开门",
+          "b": "v-wear-coat",
+          "bText": "穿外套",
+          "sim": 0.5764
+        },
+        {
+          "a": "v-drink",
+          "aText": "喝水",
+          "b": "v-wash-face",
+          "bText": "洗脸",
+          "sim": 0.5727
+        },
+        {
+          "a": "v-drink",
+          "aText": "喝水",
+          "b": "v-fold-clothes",
+          "bText": "叠衣服",
+          "sim": 0.5712
+        },
+        {
+          "a": "v-fold-clothes",
+          "aText": "叠衣服",
+          "b": "v-wear-coat",
+          "bText": "穿外套",
+          "sim": 0.5711
+        },
+        {
+          "a": "v-wear-coat",
+          "aText": "穿外套",
+          "b": "v-write",
+          "bText": "写字",
+          "sim": 0.5611
+        },
+        {
+          "a": "v-comb-hair",
+          "aText": "梳头",
+          "b": "v-drink",
+          "bText": "喝水",
+          "sim": 0.5606
+        },
+        {
+          "a": "v-call-phone",
+          "aText": "打电话",
+          "b": "v-tie-shoes",
+          "bText": "系鞋带",
+          "sim": 0.5558
+        },
+        {
+          "a": "v-comb-hair",
+          "aText": "梳头",
+          "b": "v-wear-coat",
+          "bText": "穿外套",
+          "sim": 0.5547
+        },
+        {
+          "a": "v-drink",
+          "aText": "喝水",
+          "b": "v-open-door",
+          "bText": "开门",
+          "sim": 0.5536
+        }
+      ],
+      "crossCategoryVisualTraps": [
+        {
+          "a": "v-pour-water",
+          "aText": "倒水",
+          "aCat": "居家家务",
+          "b": "v-read-book",
+          "bText": "看书",
+          "bCat": "日常活动",
+          "visualSim": 0.4699,
+          "semanticSim": 0.5185
+        },
+        {
+          "a": "v-cook",
+          "aText": "炒菜",
+          "aCat": "居家家务",
+          "b": "v-water-flowers",
+          "bText": "浇花",
+          "bCat": "日常活动",
+          "visualSim": 0.4665,
+          "semanticSim": 0.5205
+        },
+        {
+          "a": "v-call-phone",
+          "aText": "打电话",
+          "aCat": "日常活动",
+          "b": "v-cook",
+          "bText": "炒菜",
+          "bCat": "居家家务",
+          "visualSim": 0.4584,
+          "semanticSim": 0.5287
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 DrawFree Lee and respective third-party asset authors
+(see THIRD_PARTY_NOTICES.md and metadata/provenance.csv for exact per-file attributions).
+
+This dataset compilation is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International Public License.
+
+You are free to:
+  * Share — copy and redistribute the material in any medium or format
+  * Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+  * Attribution — You must give appropriate credit, provide a link to the license,
+    and indicate if changes were made (including preserving third-party notices for
+    PLOS ONE Moreno-Martínez & Montoro 2012 and ARASAAC).
+  * NonCommercial — You may not use the material for commercial purposes.
+  * ShareAlike — If you remix, transform, and build upon the material, you must
+    distribute your contributions under the same license as the original.
+
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+---
+Helper scripts in `scripts/` (`verify_dataset.py`, `load_example.py`) are separately
+licensed under the MIT License.

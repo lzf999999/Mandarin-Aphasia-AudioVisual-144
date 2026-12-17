@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use Mandarin-Aphasia-AudioVisual-144 (MAAV-144) in your research, thesis, or rehabilitation software, please cite it using the metadata below."
+title: "Mandarin-Aphasia-AudioVisual-144 (MAAV-144): A Standardized Audio-Visual Stimulus Dataset for Mandarin Chinese Aphasia Rehabilitation"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: "CC-BY-NC-SA-4.0"
+repository-code: "https://github.com/lzf999999/Mandarin-Aphasia-AudioVisual-144"
+url: "https://github.com/lzf999999/Mandarin-Aphasia-AudioVisual-144"
+type: dataset
+authors:
+  - family-names: "Lee"
+    given-names: "DrawFree"
+    alias: "lzf999999"
+keywords:
+  - aphasia
+  - mandarin-chinese
+  - speech-language-pathology
+  - psycholinguistics
+  - audio-visual-dataset
+  - picture-word-matching
+  - semantic-similarity
+  - visual-similarity
+abstract: >-
+  Mandarin-Aphasia-AudioVisual-144 (MAAV-144) is a clinically balanced, offline-ready
+  Mandarin Chinese audio-visual stimulus benchmark for aphasia auditory comprehension
+  and speech repetition research. It provides 120 balanced nouns (60 living / 60
+  non-living across 8 categories) with 1:1 aligned standardized white-background
+  photographs and flat illustrations, 24 daily action verbs, 6-dimensional
+  psycholinguistic annotations, 432 three-voice 24 kHz PCM WAV recordings, and
+  precomputed orthogonal BGE-M3 semantic and DINOv2-Large visual similarity matrices.
