@@ -1,6 +1,6 @@
 # Mandarin-Aphasia-AudioVisual-144 (MAAV-144)
 
-**普通话失语症标准化视听双模态刺激数据集（v1.0.0）**
+**普通话失语症标准化视听双模态刺激数据集（v1.1.0）**
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-166b62.svg)](LICENSE)
 [![Concepts](https://img.shields.io/badge/Concepts-144%20(120%20Nouns%20%2B%2024%20Verbs)-2b6cb0.svg)](metadata/words.csv)
@@ -18,12 +18,12 @@
 1. **严格均衡的 120 名词 + 24 动词词表 / Balanced 120-Noun + 24-Verb Lexicon**
    - **120 个具体名词**：严格 **1:1 生命性配比（60 生物 / 60 非生物）**，横跨 8 大日常语义类别（每类均 ≥ 10 词：动物 26、日用品 18、水果 17、蔬菜 17、家居 12、交通 10、文体 10、衣物 10），覆盖高频（71）/ 中频（32）/ 低频（17）与单音节（16）/ 双音节（82）/ 多音节（22）梯度。
    - **24 个生活动作动词**：覆盖生活自理（8）、居家家务（8）、日常活动（8），支持失语症临床经典的**名词–动词分离（Noun–Verb Dissociation）**评估。
-2. **1:1 同词对齐的「白底实物照 × 扁平插画」双视觉模态 / 1:1 Aligned Dual Visual Modalities**
-   - 全部 120 个名词同时配备**标准化白底棚拍实物照片**与**清晰轮廓扁平插画**（`640×640` 纯白底居中、单主体、无文字水印），经逐张人工质检并对 10 例低对比度/语义偏差图完成返修，支持严格受控的跨视觉模态对照实验。
+2. **1:1 同词对齐的「100% 实拍白底实物照 × 扁平插画」双视觉模态 / 1:1 Aligned Dual Visual Modalities (100% Authentic Photos)**
+   - 全部 120 个名词同时配备**100% 真实摄影白底标准实物照片**（零 AI 生图：PLOS ONE 63 张 + UCSD Brady Lab 28 张 + Wikimedia Commons 开源实拍 29 张，统一 `640×640` 纯白底居中）与**清晰轮廓扁平插画**，逐张人工视觉质检，支持严格受控的跨视觉模态对照实验。
 3. **6 维结构化心理语言学临床标注 / 6-Dimensional Psycholinguistic Annotations**
    - 每词配备结构化标注：`animacy`（生命性）、`word_class`（词类）、`frequency_tier`（词频层级）、`syllable_count`（音节词长）、`visual_complexity`（视觉复杂度）、`pinyin` / `initial_consonant`（拼音与声母）、`semantic_tags`（语义/形态特征标签）与简明临床备注（`clinical_note`）。
-4. **三声线全离线 24 kHz PCM 音频 / 3-Voice Verified Offline PCM Audio (432 WAVs)**
-   - 全部 144 词提供 **标准女声（晓晓）**、**温和男声（云希）** 与 **自然慢读女声（`-22%` 语速）** 三套 `24 kHz, 16-bit, Mono PCM WAV`，全部通过非静音峰值与 SHA-256 完整性校验。
+4. **三声线全离线 24 kHz PCM 音频 / 3-Voice Audited Offline PCM Audio (432 WAVs)**
+   - 全部 144 词提供 **标准女声（晓晓）**、**温和男声（云希）** 与 **自然慢读女声** 三套 `24 kHz, 16-bit, Mono PCM WAV`；v1.1.0 经 `faster-whisper large-v3-turbo` 全量听写、基频 $F_0$ 声调曲线测量与逐条复听，修复全部 27 条单字声调/叹词误读/轻声偏重异常，并修正 `backpack` 拼音标注（`bēi bāo`），通过非静音峰值与 SHA-256 校验。
 5. **正交解耦的「语义 + 视觉」双模态相似度矩阵 / Orthogonal Semantic & Visual Similarity Matrices**
    - 离线预计算 **`BAAI/bge-m3`**（144 词中文语义，10,296 词对）与无文本监督的纯自监督视觉编码器 **`facebook/dinov2-large`**（264 图视觉形态）上三角余弦相似度矩阵（仅 98 KB），支持连续难度干扰项抽样与「语义混淆 vs 视觉形态混淆」定量归因。
 
@@ -35,7 +35,7 @@
 
 | Subset / Modality | Count | Specification | Sources & Provenance |
 |---|---:|---|---|
-| **Noun Photos** (`media/images/photos/`) | 120 | White-bg centered, single object | 50 Moreno-Martínez & Montoro (2012, PLOS ONE, CC-BY) + 70 Qwen-Image-2.1-Turbo (QA-verified) |
+| **Noun Photos** (`media/images/photos/`) | 120 | **100% Real Photos**, `640×640` white-bg | 63 Moreno-Martínez & Montoro (2012, PLOS ONE, CC-BY) + 28 UCSD Brady Lab (2008, PNAS) + 29 Wikimedia Commons (CC0/PD/CC-BY/CC-BY-SA) |
 | **Noun Illustrations** (`media/images/illustrations/`) | 120 | 1:1 aligned with Noun Photos | 98 ARASAAC (CC BY-NC-SA 4.0) + 22 Qwen-Image-2.1-Turbo (QA-verified) |
 | **Action Verb Illustrations** (`media/images/verbs/`) | 24 | Clean flat clinical action scenes | 24 Qwen-Image-2.1-Turbo (QA-verified) |
 | **Female Standard Audio** (`media/audio/female_standard/`) | 144 | 24 kHz 16-bit Mono PCM WAV | Microsoft Neural TTS (`zh-CN-XiaoxiaoNeural`) |
@@ -106,7 +106,7 @@ python scripts/load_example.py
   title     = {Mandarin-Aphasia-AudioVisual-144 (MAAV-144): A Standardized Audio-Visual Stimulus Dataset for Mandarin Chinese Aphasia Rehabilitation},
   author    = {Lee, DrawFree},
   year      = {2026},
-  version   = {1.0.0},
+  version   = {1.1.0},
   publisher = {GitHub},
   url       = {https://github.com/lzf999999/Mandarin-Aphasia-AudioVisual-144},
   note      = {120 balanced nouns (60 living / 60 non-living, 1:1 photo and illustration aligned), 24 daily action verbs, 6-dimensional psycholinguistic annotations, 432 three-voice 24kHz PCM WAVs, and orthogonal BGE-M3 + DINOv2-Large similarity matrices}

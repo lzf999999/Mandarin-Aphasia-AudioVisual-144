@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use Mandarin-Aphasia-AudioVisual-144 (MAAV-144) in your research, thesis, or rehabilitation software, please cite it using the metadata below."
 title: "Mandarin-Aphasia-AudioVisual-144 (MAAV-144): A Standardized Audio-Visual Stimulus Dataset for Mandarin Chinese Aphasia Rehabilitation"
-version: "1.0.0"
-date-released: "2026-12-17"
+version: "1.1.0"
+date-released: "2026-12-24"
 license: "CC-BY-NC-SA-4.0"
 repository-code: "https://github.com/lzf999999/Mandarin-Aphasia-AudioVisual-144"
 url: "https://github.com/lzf999999/Mandarin-Aphasia-AudioVisual-144"

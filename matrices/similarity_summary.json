@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:44:13.642278+00:00",
+  "generatedAt": "2026-12-23T16:58:54.825354+00:00",
   "models": {
     "semantic": "BAAI/bge-m3",
     "visual": "facebook/dinov2-large"
@@ -187,8 +187,8 @@
       "count": 120,
       "sameCategorySemanticMean": 0.5704,
       "crossCategorySemanticMean": 0.4086,
-      "sameCategoryVisualMean": 0.1662,
-      "crossCategoryVisualMean": 0.1107,
+      "sameCategoryVisualMean": 0.1689,
+      "crossCategoryVisualMean": 0.1097,
       "topVisualPairs": [
         {
           "a": "lemon",
@@ -202,42 +202,28 @@
           "aText": "大蒜",
           "b": "onion",
           "bText": "洋葱",
-          "sim": 0.7691
-        },
-        {
-          "a": "comb",
-          "aText": "梳子",
-          "b": "toothbrush",
-          "bText": "牙刷",
-          "sim": 0.7114
-        },
-        {
-          "a": "carrot",
-          "aText": "胡萝卜",
-          "b": "white-radish",
-          "bText": "白萝卜",
-          "sim": 0.6348
-        },
-        {
-          "a": "dress",
-          "aText": "连衣裙",
-          "b": "skirt",
-          "bText": "裙子",
-          "sim": 0.5351
+          "sim": 0.7825
         },
         {
           "a": "bowl",
           "aText": "碗",
           "b": "plate",
           "bText": "盘子",
-          "sim": 0.5192
+          "sim": 0.5881
+        },
+        {
+          "a": "carrot",
+          "aText": "胡萝卜",
+          "b": "white-radish",
+          "bText": "白萝卜",
+          "sim": 0.5811
         },
         {
           "a": "peanut",
           "aText": "花生",
           "b": "walnut",
           "bText": "核桃",
-          "sim": 0.4584
+          "sim": 0.5219
         },
         {
           "a": "chair",
@@ -247,25 +233,18 @@
           "sim": 0.4526
         },
         {
-          "a": "bitter-gourd",
-          "aText": "苦瓜",
-          "b": "cucumber",
-          "bText": "黄瓜",
-          "sim": 0.4418
-        },
-        {
-          "a": "backpack",
-          "aText": "背包",
-          "b": "suitcase",
-          "bText": "行李箱",
-          "sim": 0.4416
-        },
-        {
           "a": "pencil",
           "aText": "铅笔",
           "b": "ruler",
           "bText": "尺子",
           "sim": 0.4381
+        },
+        {
+          "a": "thermometer",
+          "aText": "体温计",
+          "b": "toothbrush",
+          "bText": "牙刷",
+          "sim": 0.4285
         },
         {
           "a": "carrot",
@@ -275,46 +254,39 @@
           "sim": 0.4229
         },
         {
-          "a": "refrigerator",
-          "aText": "冰箱",
-          "b": "washing-machine",
-          "bText": "洗衣机",
-          "sim": 0.412
-        },
-        {
-          "a": "thermometer",
-          "aText": "体温计",
-          "b": "toothbrush",
-          "bText": "牙刷",
-          "sim": 0.4076
-        },
-        {
-          "a": "bicycle",
-          "aText": "自行车",
-          "b": "motorcycle",
-          "bText": "摩托车",
-          "sim": 0.387
-        },
-        {
           "a": "enoki",
           "aText": "金针菇",
           "b": "mushroom",
           "bText": "蘑菇",
-          "sim": 0.386
+          "sim": 0.4227
         },
         {
-          "a": "apple",
-          "aText": "苹果",
-          "b": "cherry",
-          "bText": "樱桃",
-          "sim": 0.3653
+          "a": "jujube",
+          "aText": "枣",
+          "b": "peanut",
+          "bText": "花生",
+          "sim": 0.4213
         },
         {
-          "a": "pillow",
-          "aText": "枕头",
-          "b": "sofa",
-          "bText": "沙发",
-          "sim": 0.3618
+          "a": "lion",
+          "aText": "狮子",
+          "b": "tiger",
+          "bText": "老虎",
+          "sim": 0.4093
+        },
+        {
+          "a": "bus",
+          "aText": "公交车",
+          "b": "fire-engine",
+          "bText": "消防车",
+          "sim": 0.3749
+        },
+        {
+          "a": "orange",
+          "aText": "橙子",
+          "b": "pumpkin",
+          "bText": "南瓜",
+          "sim": 0.3578
         },
         {
           "a": "apple",
@@ -329,6 +301,34 @@
           "b": "watermelon",
           "bText": "西瓜",
           "sim": 0.3569
+        },
+        {
+          "a": "banana",
+          "aText": "香蕉",
+          "b": "lemon",
+          "bText": "柠檬",
+          "sim": 0.3569
+        },
+        {
+          "a": "skirt",
+          "aText": "裙子",
+          "b": "trousers",
+          "bText": "裤子",
+          "sim": 0.3555
+        },
+        {
+          "a": "eraser",
+          "aText": "橡皮",
+          "b": "soap",
+          "bText": "肥皂",
+          "sim": 0.3552
+        },
+        {
+          "a": "banana",
+          "aText": "香蕉",
+          "b": "orange",
+          "bText": "橙子",
+          "sim": 0.3544
         }
       ],
       "crossCategoryVisualTraps": []
